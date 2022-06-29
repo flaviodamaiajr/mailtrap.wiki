@@ -48,7 +48,7 @@ mailtrap.Send(email);
 ```csharp
 using Mailtrap.Source.Models;
 
-var mailtrap = new MailtrapSender("6735933d9d9015", "335cbb2418df52");
+var mailtrap = new MailtrapSender("your username", "your password");
 
 var body = "<html>" +
            "<head>" +
